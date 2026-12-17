@@ -1583,12 +1583,16 @@ final class SettingsWindow: NSObject, NSWindowDelegate {
         row.orientation = .vertical
         row.alignment = .leading
         row.spacing = 8
-        section("Captions",
-                "The offer to save the transcript, as if Clear after were its length "
-                + "away; with nothing said yet, two sample boxes stand in. Needs the "
-                + "offer and Clear after on. And the line an expired trial ends with, button and hold "
-                + "included, taken down when the hold runs out; nothing is paused.",
-                row, nil)
+        // The trial's sentence only where its button is: the 0BSD edition
+        // has neither (PLAN.md §25).
+        var captionsDetail = "The offer to save the transcript, as if Clear after were its length "
+            + "away; with nothing said yet, two sample boxes stand in. Needs the "
+            + "offer and Clear after on."
+        if onShowTrialEnded != nil {
+            captionsDetail += " And the line an expired trial ends with, button and hold "
+                + "included, taken down when the hold runs out; nothing is paused."
+        }
+        section("Captions", captionsDetail, row, nil)
         return stack
     }
 

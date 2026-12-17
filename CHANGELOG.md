@@ -111,10 +111,12 @@ and the DMG name show.
 
 ## 1.17.1 · 2026-10-25
 
+<!-- [main-edition] -->
 - **No update offered for a version you already have.** If you installed a
   newer Subtitles yourself after the app had found an update, the menu could
   keep offering that older version. It now forgets an update that isn't
   newer than the copy running, and clears it when a check finds nothing new.
+<!-- [/main-edition] -->
 - **The welcome window's demo lists the new languages.** Its Language /
   Models and Translate To menus show Polish and Swedish, and Danish and
   Norwegian under Experimental, as the app's own menus do.
@@ -230,10 +232,18 @@ and the DMG name show.
 - **The original steps back.** While the translation is read, the original
   drops to a quarter of its volume and comes back after. Lower the Original
   While Speaking, in the same menu, turns this off.
+<!-- [main-edition] -->
 - **Made for VoiceOver.** VoiceOver reads the caption box and presses its
   button. The offer to save the transcript and the trial's last line are
   spoken as they appear, and stay up for 30 seconds instead of 10.
   VoiceOver's own speech is never captioned, translated or turned down.
+<!-- [/main-edition] -->
+<!-- [0bsd-edition]
+- **Made for VoiceOver.** VoiceOver reads the caption box and presses its
+  button. The offer to save the transcript is spoken as it appears, and
+  stays up for 30 seconds instead of 10. VoiceOver's own speech is never
+  captioned, translated or turned down.
+[/0bsd-edition] -->
 - **Talk over the translation.** With the microphone and the Mac's
   speakers, the translation waits for a pause before it speaks, and anyone
   who talks while it reads is still captioned: the echo cancellation macOS
@@ -262,8 +272,10 @@ and the DMG name show.
   starting over when the history clears or captions pause.
 - **Clear after is at least 20 seconds,** which leaves room for the offer
   before the history goes.
+<!-- [main-edition] -->
 - The trial's last line shows at once, with a Buy a License button and a
   bar for its 15 seconds, which hovering holds too.
+<!-- [/main-edition] -->
 - Settings animates between panes of different heights.
 
 ## 1.11.0 · 2026-09-25
